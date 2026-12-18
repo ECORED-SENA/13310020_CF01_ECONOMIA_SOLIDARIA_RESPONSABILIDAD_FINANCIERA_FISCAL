@@ -21,21 +21,19 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img2.png", alt="" style="width: 300px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
-            .row(titulo="Rapidez").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Antes de enviar información, conviene comprobar que el contenido esté completo, el destinatario sea correcto, el tono corresponda al propósito y los archivos mencionados estén incorporados. La inmediatez no debe impedir una revisión básica.
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Estatutos vigentes").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permiten reconocer el nombre, la finalidad, la fuente de recursos y las reglas generales de cada fondo, conformando un listado inicial de fondos estatutarios.
             .row(titulo="Actas de asamblea general").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Registran la creación de fondos voluntarios, la aplicación de excedentes y las modificaciones aprobadas. Permiten confirmar la autorización y la fecha de creación.
             .row(titulo="Reglamentos internos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Establecen beneficiarios, requisitos, usos permitidos, montos y procedimientos de aprobación, precisando las condiciones prácticas para utilizar los recursos.
-      .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
             .row(titulo="Estados financieros").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permiten revisar los saldos, movimientos y la clasificación contable de los fondos, así como confirmar los recursos registrados.
+      .row.align-items-center.mb-5
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Auxiliares contables").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Detallan incrementos, aplicaciones, pagos y saldos, facilitando la trazabilidad de los movimientos realizados en cada fondo.
             .row(titulo="Presupuesto anual").ajuste-cajaAcordion.ajuste-vineta
@@ -307,7 +305,7 @@
             h4 Anexo 1. Destinación de excedentes en economía solidaria
             p.mb-0 Consulte el documento “#[b Anexo 1. Destinación de excedentes en economía solidaria]” y profundice sobre las destinaciones, el tratamiento del remanente y la secuencia necesaria para formalizar y registrar la decisión.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Destinacion_excedentes_en_economia_solidaria.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo01_Destinacion_excedentes_editable.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
@@ -319,21 +317,21 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img18.png", alt="" style="width: 380px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Fondo objeto de seguimiento").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Identifica el fondo que será revisado durante el periodo. En el ejemplo, corresponde al #[b Fondo de Educación].
             .row(titulo="Objetivo").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Define el resultado que se espera alcanzar con los recursos. Para el Fondo de Educación, se busca fortalecer los conocimientos cooperativos y financieros de los asociados.
             .row(titulo="Presupuesto aprobado").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Establece el valor disponible para ejecutar las actividades programadas. En este caso, se dispone de #[b $ 12.000.000 para el periodo anual].
+              p.mb-3 Establece el valor disponible para ejecutar las actividades programadas. En este caso, se dispone de #[b $12.000.000 para el periodo anual].
             .row(titulo="Actividades programadas").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Precisa las acciones que serán financiadas con los recursos del fondo, como talleres, materiales educativos y jornadas de formación.
             .row(titulo="Indicadores").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permiten medir la ejecución y los resultados mediante variables como porcentaje ejecutado, número de participantes y cantidad de actividades realizadas.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Responsable").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Identifica la persona, comité o área encargada de ejecutar las actividades y presentar la información de seguimiento. En el ejemplo participan el Comité de Educación y la gerencia.
             .row(titulo="Periodicidad").ajuste-cajaAcordion.ajuste-vineta
@@ -457,8 +455,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img23.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Origen de los recursos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Debe informarse la fuente y el valor de los recursos incorporados al fondo. La información puede respaldarse con actas, presupuesto, comprobantes contables o convenios y dirigirse a asociados, administración y órganos de control.
             .row(titulo="Finalidad del fondo").ajuste-cajaAcordion.ajuste-vineta
@@ -470,8 +468,8 @@
             .row(titulo="Beneficiarios").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Identifica las personas o grupos atendidos por el fondo. La información se respalda mediante solicitudes, aprobaciones y registros de entrega y facilita el control sobre la asignación de los beneficios.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Resultados alcanzados").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Presenta las actividades realizadas y los beneficios obtenidos. Puede sustentarse con informes, listas de asistencia, registros fotográficos o evaluaciones y comunicarse a los asociados y demás instancias correspondientes.
             .row(titulo="Saldo disponible").ajuste-cajaAcordion.ajuste-vineta

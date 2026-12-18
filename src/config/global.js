@@ -333,8 +333,8 @@ export default {
     },
     {
       referencia:
-        'Congreso de Colombia. (2005, 8 de julio). Ley 962 de 2005. Por la cual se dictan disposiciones sobre racionalización de trámites y procedimientos administrativos de los organismos y entidades del Estado y de los particulares que ejercen funciones públicas o prestan servicios públicos',
-      link: 'https://www.suin-juriscol.gov.co/viewDocument.asp?id=1671809',
+        'Congreso de Colombia. (2005, 8 de julio). Ley 962 de 2005. Por la cual se dictan disposiciones sobre racionalización de trámites y procedimientos administrativos de los organismos y entidades del Estado y de los particulares que ejercen funciones públicas o prestan servicios públicos. ',
+      link: '',
     },
     {
       referencia:
@@ -353,7 +353,7 @@ export default {
     },
     {
       referencia:
-        'Dirección de Impuestos y Aduanas Nacionales. (s. f.). Sistema de Facturación Electrónica. ',
+        'Dirección de Impuestos y Aduanas Nacionales. (s. f.). Sistema de Factura Electrónica. ',
       link: 'https://micrositios.dian.gov.co/sistema-de-facturacion-electronica/',
     },
     {
@@ -384,7 +384,7 @@ export default {
     {
       referencia:
         'Presidencia de la República de Colombia. (2026, 7 de julio). Decreto 701 de 2026. Por el cual se modifican parcialmente los marcos técnicos de las Normas de Información Financiera para el Grupo 1 y de Información Financiera para las PYMES, Grupo 2, del Decreto 2420 de 2015, Único Reglamentario de las Normas de Contabilidad, de Información Financiera y de Aseguramiento de la Información, y se dictan otras disposiciones. ',
-      link: 'https://www.suin-juriscol.gov.co/viewDocument.asp?id=30056712',
+      link: '',
     },
     {
       referencia:
@@ -399,12 +399,12 @@ export default {
     {
       referencia:
         'Superintendencia de la Economía Solidaria. (2025, 29 de julio). Circular Externa 87 de 2025. Instrucciones reporte formato de Balance Social y el Beneficio Solidario para fondos de empleados. ',
-      link: 'https://www.suin-juriscol.gov.co/viewDocument.asp?id=30055404',
+      link: '',
     },
     {
       referencia:
         'Superintendencia de la Economía Solidaria. (2026, 10 de abril). Capturador de información financiera: Sistema Integrado de Captura de la Superintendencia de la Economía Solidaria (SICSES). ',
-      link: 'https://supersolidaria.gov.co/es/content/capturador-de-informacion-financiera',
+      link: '',
     },
     {
       referencia:
@@ -419,7 +419,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06. Responsable del ecosistema virtual de recursos educativos digitales',
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -482,13 +482,13 @@ export default {
         },
         {
           nombre: 'Maria Carolina Tamayo Lopez',
-          cargo: 'Locución',
+          cargo: 'Locutora',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
           nombre: 'German Acosta Ramos',
-          cargo: 'Locución',
+          cargo: 'Locutor',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -498,25 +498,25 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
+          nombre: 'Aixa Natalia Sendoya Fernández',
+          cargo: 'Validadora de recursos educativos digitales',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
           nombre: 'Ricardo Oliveros Zambrano',
           cargo: 'Validador de recursos educativos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Aixa Natalia Sendoya Fernández',
-          cargo: 'Validador de recursos educativos digitales',
-          centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
-        },
-        {
-          nombre: 'Daniel Ricardo Mutis Gómez',
+          nombre: 'Anyerson Wilfredo Pizo Ossa',
           cargo: 'Evaluador para contenidos inclusivos y accesibles',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Anyerson Wilfredo Pizo Ossa',
+          nombre: 'Daniel Ricardo Mutis Gómez',
           cargo: 'Evaluador para contenidos inclusivos y accesibles',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',

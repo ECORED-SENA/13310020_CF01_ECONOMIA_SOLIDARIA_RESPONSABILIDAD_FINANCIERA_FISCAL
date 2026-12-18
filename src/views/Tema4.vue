@@ -151,7 +151,7 @@
                   td.texto-left Valores aprobados, porcentajes y destinaciones.
       p.mb-0 La clasificación de los soportes facilita demostrar las operaciones y conservar su trazabilidad desde la decisión que las origina hasta el registro correspondiente.
       Separador
-      #t_4_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 4.2 Elaboración y diligenciamiento de soportes contables
       p.mb-5 El diligenciamiento de los soportes permite identificar y relacionar cada operación con la organización solidaria. Según la naturaleza del documento, deben comprobarse datos como fecha, consecutivo, tercero, concepto, valor, autorizaciones y anexos, de manera que la información corresponda con el hecho económico y facilite su posterior registro.
       .box___style_4(data-aos="zoom-in").mb-5
@@ -173,7 +173,8 @@
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
-                | Fecha: corresponde al periodo en que ocurrió la operación. 
+                | Fecha: corresponde al periodo en que ocurrió la operación.
+                #t_4_2
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
@@ -181,7 +182,7 @@
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
-                | Tercero: el asociado, proveedor, cliente o beneficiario está plenamente identificado. 
+                | Tercero: el asociado, proveedor, cliente o beneficiario está plenamente identificado.
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
@@ -201,7 +202,7 @@
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
-                | Fondo o área relacionada: corresponde a la finalidad autorizada. 
+                | Fondo o área relacionada: corresponde a la finalidad autorizada.
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
@@ -349,7 +350,7 @@
                   td.texto-left Es posible relacionar el comprobante con el pago, recaudo o movimiento correspondiente.
       p.mb-0 El diligenciamiento adecuado permite relacionar el hecho económico, la autorización, los soportes, el comprobante y el registro, reduciendo errores y operaciones sin respaldo.
       Separador
-      #t_4_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 4.3 Normativa comercial, contable y tributaria
       p Una misma operación puede estar sometida a disposiciones comerciales, contables, tributarias, solidarias y de supervisión. Identificar la norma aplicable exige considerar la naturaleza jurídica de la organización y las características del hecho económico, evitando confundir el tratamiento contable con las obligaciones fiscales o generalizar reglas sectoriales.
       p.mb-5 Los principales ámbitos que orientan las operaciones se sintetizan así:
@@ -365,7 +366,7 @@
               th.ajuste-border-tabla.texto-left Aspectos que regula
               th.texto-left Aplicación en la organización
           tbody
-            tr
+            tr#t_4_3
               td.ajuste-border-tabla.texto-left.text-weight-bold Comercial
               td.ajuste-border-tabla.texto-left Código de Comercio
               td.ajuste-border-tabla.texto-left Libros, papeles, comprobantes, registros y prueba de las operaciones comerciales.
@@ -504,11 +505,11 @@
             h4 Anexo 2. Normativa comercial, contable y tributaria 
             p.mb-0 Consulte el documento “#[b Anexo 2. Normativa comercial, contable y tributaria]” y profundice sobre fuentes normativas, su ámbito de aplicación, actualización y consulta oficial.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_02_Normativa_comercial_contable_tributaria.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo02_Normativa_comercial_contable_tributaria.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
-      #t_4_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 4.4 Autoridades y entes de control
       p Las organizaciones solidarias pueden relacionarse con diferentes autoridades según su naturaleza, actividad y responsabilidades. La supervisión sectorial, el control tributario y la regulación contable cumplen funciones distintas, por lo que debe identificarse la competencia de cada entidad sin confundirla con las responsabilidades de los órganos internos de administración y control.
       p.mb-5 Las principales autoridades relacionadas con la información financiera y contable son:
@@ -558,9 +559,10 @@
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t4/img38.png', alt='' style="max-width: 500px").m-auto
+            #t_4_4
       p.mb-0 En las organizaciones vigiladas, el Sistema Integrado de Captura de la Superintendencia de la Economía Solidaria (SICSES) permite capturar y validar información básica, financiera, estadística y operativa para el Formulario Oficial de Rendición de Cuentas. La página institucional del sistema fue actualizada en abril de 2026.
       Separador
-      #t_4_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 4.5 Conservación documental y seguridad de la información
       p.mb-5 La conservación documental busca mantener soportes, libros, comprobantes y demás registros completos, organizados y disponibles durante el tiempo exigido. La Ley 962 de 2005 establece un término general de diez años para los libros y papeles de comercio, siempre que se garantice su reproducción.
       .bloque-texto-g.color-secundario.p-3.p-sm-4.p-md-5.mb-5(data-aos="zoom-in")
@@ -591,7 +593,7 @@
               td.ajuste-border-tabla.texto-left Utilizar rótulos, consecutivos, fechas y referencias.
               td.ajuste-border-tabla.texto-left Asignar nombres normalizados, fechas y metadatos.
               td.texto-left Recuperación rápida de la información.
-            tr
+            tr#t_4_5
               td.ajuste-border-tabla.texto-left.text-weight-bold Integridad
               td.ajuste-border-tabla.texto-left Evitar tachaduras, sustituciones o pérdida de hojas.
               td.ajuste-border-tabla.texto-left Restringir modificaciones y conservar versiones autorizadas.

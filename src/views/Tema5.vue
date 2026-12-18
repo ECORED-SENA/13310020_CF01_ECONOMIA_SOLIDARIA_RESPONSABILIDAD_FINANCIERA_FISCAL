@@ -51,13 +51,6 @@
                     img(src='@/assets/curso/temas/t5/img5.png', alt='' style="max-width: 500px").m-auto
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
-                  h4 Intermedios
-                  p.mb-0 Presentan información correspondiente a un periodo inferior al cierre anual y permiten realizar seguimiento a la evolución financiera de la organización durante el ejercicio.
-                .col-xl-6
-                  figure
-                    img(src='@/assets/curso/temas/t5/img6.png', alt='' style="max-width: 500px").m-auto
-              .row.justify-content-center.align-items-center
-                .col-xl-6.mb-4
                   h4 Comparativos
                   p.mb-0 Relacionan cifras del periodo actual con las de uno o más periodos anteriores para facilitar el análisis de cambios en recursos, obligaciones, resultados y otras partidas relevantes.
                 .col-xl-6
@@ -116,7 +109,7 @@
       p.mb-5 La relación entre estos elementos y la información financiera puede sintetizarse así:
       .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
         h5 Tabla 18.
-        span Elementos de los estados financieros
+        span Elementos de los estados financieros e información relevante asociada
       .tabla-a(data-aos="zoom-in").mb-5
         table
           thead
@@ -237,8 +230,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t5/img7.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Efectivo y equivalentes").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Define qué recursos cumplen las condiciones para presentarse como efectivo o equivalentes y orienta la conciliación de caja, bancos y partidas pendientes al cierre.
             .row(titulo="Cartera").ajuste-cajaAcordion.ajuste-vineta
@@ -250,8 +243,8 @@
             .row(titulo="Obligaciones financieras").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Orienta el reconocimiento y medición de créditos, intereses y demás costos relacionados. Su aplicación requiere conciliar los saldos con extractos, contratos y tablas de amortización.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Ingresos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Establece el momento y las condiciones para reconocer servicios y otras actividades. El ingreso debe corresponder al periodo y cumplir los criterios del marco aplicable, aunque su recaudo pueda ocurrir posteriormente.
             .row(titulo="Costos y gastos").ajuste-cajaAcordion.ajuste-vineta
@@ -414,8 +407,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t5/img8.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Ingresos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se comparan los valores del periodo con el presupuesto y periodos anteriores. Las variaciones pueden relacionarse con cambios en servicios, número de asociados, actividades desarrolladas u otras condiciones que deben explicarse.
             .row(titulo="Costos").ajuste-cajaAcordion.ajuste-vineta
@@ -429,8 +422,8 @@
             .row(titulo="Cartera").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se analizan cuentas por cobrar, vencimientos y deterioro. Una proporción elevada de cartera vencida puede reducir los recaudos esperados y afectar la capacidad para atender obligaciones.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Obligaciones").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se revisan proveedores, créditos, impuestos y demás pasivos, considerando sus fechas de vencimiento. Su comportamiento debe compararse con el efectivo disponible y los recaudos previstos.
             .row(titulo="Aportes sociales").ajuste-cajaAcordion.ajuste-vineta

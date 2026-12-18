@@ -122,7 +122,7 @@
                   td.texto-left Considerar principios solidarios, beneficio colectivo y reglas internas y sectoriales.
       p.mb-0 De esta forma, los principios de la economía solidaria orientan el manejo de los recursos y determinan cómo deben adoptarse, documentarse y controlarse las decisiones financieras. Esta comprensión permite avanzar hacia el estudio de los recursos monetarios, los fondos solidarios y su relación con las necesidades de la organización y de sus asociados.
       Separador
-      #t_1_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 1.2 Recursos monetarios en organizaciones solidarias
       p Los recursos monetarios son valores que la organización recibe y administra para cumplir su objeto social, atender el funcionamiento, prestar servicios y desarrollar proyectos. Pueden provenir de diferentes fuentes y su utilización debe considerar el origen, la finalidad, las restricciones aplicables y, cuando corresponda, la destinación específica.
       p.mb-5 Las principales fuentes y las condiciones generales para su utilización se sintetizan así:
@@ -140,7 +140,7 @@
                   th.ajuste-border-tabla.texto-left Condición para su utilización
                   th.texto-left Control requerido
               tbody
-                tr
+                tr#t_1_2
                   td.ajuste-border-tabla.texto-left.text-weight-bold Aportes sociales
                   td.ajuste-border-tabla.texto-left Fortalecer el patrimonio y respaldar las actividades de la organización.
                   td.ajuste-border-tabla.texto-left Deben reconocerse y administrarse según la naturaleza de la entidad y sus estatutos.
@@ -223,7 +223,7 @@
                     h3 Trazabilidad
                     p.mb-0 Se conserva información que permita relacionar el origen del recurso con su utilización, los documentos que respaldan las operaciones y los saldos correspondientes.
           Separador
-          #t_1_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+          .titulo-segundo.color-acento-contenido(data-aos="fade-right")
             h2 1.3 Fondos solidarios: concepto, clases, fines y regulación
           p Los fondos solidarios son recursos separados para atender finalidades sociales, educativas, económicas, empresariales o de protección. Pueden diferenciarse por su origen, duración y finalidad, y deben conservar la destinación que motivó su creación. Su denominación y tratamiento dependen del tipo de organización y de la normativa aplicable.
           p.mb-5 Los fondos solidarios se diferencian por su finalidad, fuente de recursos y condiciones de administración. Estas son sus principales características:
@@ -287,6 +287,7 @@
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t1/img21.png', alt='' style="max-width: 500px").m-auto
+            #t_1_3
       p.mb-5 La siguiente situación permite diferenciar la finalidad de los fondos y la necesidad de reglamentar su utilización:
       .row.justify-content-center.mb-0
         .col-xl-10
@@ -346,7 +347,7 @@
                     td.ajuste-border-tabla.texto-left Forma de revisar ejecución, saldo y cumplimiento.
                     td.texto-left Informe trimestral de recursos asignados y ejecutados.
       Separador
-      #t_1_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 1.4 Órganos de administración y control: funciones y responsabilidades
       p Los órganos de administración y control orientan, ejecutan y supervisan las decisiones de la organización solidaria. Su denominación y sus competencias varían según la forma jurídica, la normativa y los estatutos. Por ello, es necesario diferenciar las responsabilidades de administración, ejecución, control social y fiscalización sin atribuirlas indistintamente a todas las instancias.
       p.mb-5 Las funciones generales de estas instancias se sintetizan de la siguiente manera:
@@ -409,7 +410,8 @@
           .box___style_3(data-aos="zoom-in")
             h5 Ejemplo aplicado
             p Una cooperativa dispone de recursos en su fondo de solidaridad y recibe varias solicitudes de auxilio. El comité encargado estudia los documentos y presenta una recomendación; la gerencia verifica la disponibilidad presupuestal y ejecuta los pagos autorizados; el consejo de administración realiza seguimiento a la aplicación del reglamento; y la junta de vigilancia revisa que el procedimiento respete los derechos de los asociados.
-            p Al cierre del periodo, la administración presenta un informe sobre los recursos disponibles, los valores ejecutados, los beneficiarios atendidos y los saldos pendientes. La asamblea examina esta información junto con los estados financieros, mientras que la revisoría fiscal, cuando corresponda, verifica la coherencia entre los registros, los soportes y las decisiones adoptadas. 
+            p Al cierre del periodo, la administración presenta un informe sobre los recursos disponibles, los valores ejecutados, los beneficiarios atendidos y los saldos pendientes. La asamblea examina esta información junto con los estados financieros, mientras que la revisoría fiscal, cuando corresponda, verifica la coherencia entre los registros, los soportes y las decisiones adoptadas.
+            #t_1_4
             p.mb-0 La separación de responsabilidades evita que una sola persona solicite, apruebe, pague y controle los mismos recursos.
       p.mb-5 La siguiente tabla presenta cómo pueden distribuirse las responsabilidades durante la utilización de recursos de un fondo solidario:
       .row.justify-content-center.mb-5
@@ -478,7 +480,7 @@
                   td.texto-left Informe de gestión y estados financieros.
       p.mb-0 La separación de responsabilidades fortalece la transparencia y evita que una misma instancia concentre la aprobación, ejecución y control de los recursos.
       Separador
-      #t_1_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+      .titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 1.5 Participación democrática y toma de decisiones sobre recursos
       p La participación democrática permite que los asociados intervengan en la orientación, administración y control de la organización mediante mecanismos establecidos. Las decisiones sobre recursos deben sustentarse en información suficiente, competencias definidas, disponibilidad, destinación, equidad, sostenibilidad y transparencia, en concordancia con los principios reconocidos por la Ley 454 de 1998.
       p.mb-5 Las etapas y responsabilidades que intervienen en una decisión financiera se presentan a continuación:
@@ -527,6 +529,7 @@
                     figure
                       img(src='@/assets/curso/temas/t1/img34.svg', alt='' style="width: 150px").m-auto
                   .col-lg.fit___pasosA-left
+                    #t_1_5
                     h3 Seguimiento
                     p.mb-0 La administración y los órganos de control comparan lo aprobado con lo ejecutado. Esta revisión considera presupuesto, auxilios, extractos e informe de actividades. Como resultado, se produce un informe de seguimiento y, si corresponde, acciones correctivas.
                 .row.align-items-center

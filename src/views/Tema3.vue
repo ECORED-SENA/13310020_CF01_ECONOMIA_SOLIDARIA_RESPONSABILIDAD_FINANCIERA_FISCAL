@@ -340,8 +340,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t3/img33.png", alt="" style="width: 300px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Recepción de aporte social").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Aumentan bancos o caja y el patrimonio social. No se presenta una disminución simultánea, porque la operación reconoce el origen patrimonial del aporte. Deben verificarse el asociado, el valor, el recibo y la naturaleza del aporte.
             .row(titulo="Prestación de servicio a crédito").ajuste-cajaAcordion.ajuste-vineta
@@ -351,8 +351,8 @@
             .row(titulo="Compra de materiales a crédito").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Aumenta el inventario, activo, costo o gasto, según la finalidad, y se genera una cuenta por pagar. Deben revisarse la naturaleza de la compra, la factura y la cuenta utilizada.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Obtención de crédito financiero").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Aumentan bancos y se genera una obligación financiera. Deben verificarse el contrato, la tasa, el plazo y la autorización correspondiente.
             .row(titulo="Pago a proveedor").ajuste-cajaAcordion.ajuste-vineta

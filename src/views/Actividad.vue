@@ -23,7 +23,7 @@ export default {
       titulo: 'Cuestionario',
       introduccion:
         '<b>Objetivo:</b> verificar la comprensión de los principios financieros de la economía solidaria y la capacidad para identificar fondos, analizar la destinación de excedentes, reconocer hechos económicos, clasificar cuentas, revisar soportes contables e interpretar información básica de los estados financieros de una organización solidaria.',
-      barajarPreguntas: false,
+      barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
@@ -485,19 +485,19 @@ export default {
             {
               id: 'a',
               texto:
-                'El comprobante de egreso que relaciona el pago realizado con los soportes de la operación, efectuado por la empresa en el desarrollo de su objeto social y actividades.',
+                'Porque la normativa comercial define la validez de los soportes y actos mercantiles, mientras que las demás normas solo aplican al cierre anual.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'La nota de contabilidad que describe la operación y las cuentas afectadas en el registro, en las actividades concernientes y directamente afectadas.',
+                'Porque la contabilidad tributaria sustituye el reconocimiento contable cuando la operación se realiza en efectivo.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'El recibo de caja que documenta el movimiento y la identificación del tercero involucrado en las operaciones de la empresa, en sus respecticas transacciones.',
+                'Porque la legislación solidaria exige omitir los impuestos sobre los ingresos derivados de actividades ordinarias.',
               esCorrecta: false,
             },
             {
