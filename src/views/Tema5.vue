@@ -51,6 +51,13 @@
                     img(src='@/assets/curso/temas/t5/img5.png', alt='' style="max-width: 500px").m-auto
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
+                  h4 Intermedios
+                  p.mb-0 Presentan información correspondiente a un periodo inferior al cierre anual y permiten realizar seguimiento a la evolución financiera de la organización durante el ejercicio.
+                .col-xl-6
+                  figure
+                    img(src='@/assets/curso/temas/t5/img20.png', alt='' style="max-width: 500px").m-auto
+              .row.justify-content-center.align-items-center
+                .col-xl-6.mb-4
                   h4 Comparativos
                   p.mb-0 Relacionan cifras del periodo actual con las de uno o más periodos anteriores para facilitar el análisis de cambios en recursos, obligaciones, resultados y otras partidas relevantes.
                 .col-xl-6
