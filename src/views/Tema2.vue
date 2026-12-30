@@ -262,7 +262,7 @@
       p Los excedentes corresponden al resultado positivo del ejercicio después de reconocer las partidas aplicables. Su destinación no es libre: debe responder al régimen jurídico, los estatutos y las decisiones competentes. Las reglas varían según el tipo de organización, por lo que deben diferenciarse las aplicaciones obligatorias de las posibles destinaciones del remanente. La Ley 454 de 1998 establece como principio económico la destinación de excedentes a servicios sociales, reservas y fondos, además de las aplicaciones permitidas a favor de los asociados.
       p.mb-5 La destinación de los excedentes depende del tipo de organización y del régimen que le resulte aplicable. Estas son las principales disposiciones:
       .bg___slider.mb-5
-        .px-5
+        .p-5
           .ajuste-slider(data-aos="zoom-in")
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center

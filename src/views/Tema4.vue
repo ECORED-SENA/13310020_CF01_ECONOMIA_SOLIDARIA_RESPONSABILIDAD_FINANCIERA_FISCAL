@@ -17,7 +17,7 @@
         h2 4.1 Soportes contables: concepto, clasificación y documentos
       p.mb-5 Un soporte contable acredita una operación y proporciona la información necesaria para identificarla, medirla y registrarla. El comprobante de contabilidad organiza estos datos antes del registro e incluye número, fecha, origen, descripción, cuantía y cuentas afectadas, junto con los documentos que respaldan la operación.
       .bg___slider.mb-5
-        .px-5
+        .p-5
           .ajuste-slider(data-aos="zoom-in")
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
@@ -174,11 +174,11 @@
                 span.fa-li
                   i.fas.fa-check-circle
                 | Fecha: corresponde al periodo en que ocurrió la operación.
-                #t_4_2
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
-                | Organización: los datos identifican correctamente a la entidad. 
+                | Organización: los datos identifican correctamente a la entidad.
+              #t_4_2
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
@@ -186,7 +186,7 @@
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
-                | Concepto: describe claramente el bien, servicio, pago, recaudo o beneficio. 
+                | Concepto: describe claramente el bien, servicio, pago, recaudo o beneficio.
               li.mb-1
                 span.fa-li
                   i.fas.fa-check-circle
@@ -365,8 +365,8 @@
               th.ajuste-border-tabla.texto-left Referente general
               th.ajuste-border-tabla.texto-left Aspectos que regula
               th.texto-left Aplicación en la organización
-          tbody
-            tr#t_4_3
+          tbody#t_4_3
+            tr
               td.ajuste-border-tabla.texto-left.text-weight-bold Comercial
               td.ajuste-border-tabla.texto-left Código de Comercio
               td.ajuste-border-tabla.texto-left Libros, papeles, comprobantes, registros y prueba de las operaciones comerciales.
@@ -514,8 +514,8 @@
       p Las organizaciones solidarias pueden relacionarse con diferentes autoridades según su naturaleza, actividad y responsabilidades. La supervisión sectorial, el control tributario y la regulación contable cumplen funciones distintas, por lo que debe identificarse la competencia de cada entidad sin confundirla con las responsabilidades de los órganos internos de administración y control.
       p.mb-5 Las principales autoridades relacionadas con la información financiera y contable son:
       .bg___slider.mb-5
-        .px-5
-          .ajuste-slider(data-aos="zoom-in")
+        .p-5
+          .ajuste-slider
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
@@ -559,7 +559,7 @@
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t4/img38.png', alt='' style="max-width: 500px").m-auto
-            #t_4_4
+          #t_4_4
       p.mb-0 En las organizaciones vigiladas, el Sistema Integrado de Captura de la Superintendencia de la Economía Solidaria (SICSES) permite capturar y validar información básica, financiera, estadística y operativa para el Formulario Oficial de Rendición de Cuentas. La página institucional del sistema fue actualizada en abril de 2026.
       Separador
       .titulo-segundo.color-acento-contenido(data-aos="fade-right")

@@ -18,7 +18,7 @@
       p Un hecho económico es un acontecimiento que produce un efecto financiero susceptible de representación monetaria. Una transacción corresponde a una operación que genera derechos, obligaciones, ingresos, gastos u otros cambios financieros. No toda decisión administrativa produce inmediatamente un registro contable; su reconocimiento depende de las condiciones del marco aplicable.
       p.mb-5 Algunas operaciones frecuentes y los aspectos que deben verificarse se presentan a continuación:
       .bg___slider.mb-5
-        .px-5
+        .p-5
           .ajuste-slider(data-aos="zoom-in")
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
@@ -153,7 +153,7 @@
       p Clasificar las cuentas implica identificar los elementos afectados por una operación de acuerdo con su naturaleza económica. Una entrada o salida de dinero no determina por sí sola su clasificación: también deben analizarse el origen, la finalidad, las obligaciones generadas y el marco contable aplicable.
       p.mb-5 Los principales grupos utilizados en el contenido se relacionan así:
       .bg___slider.mb-5
-        .px-5
+        .p-5
           .ajuste-slider(data-aos="zoom-in")
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
@@ -275,7 +275,7 @@
       p La dinámica contable explica cómo aumentan y disminuyen las cuentas y cómo sus efectos se relacionan mediante la partida doble. Cada operación debe mantener igualdad entre los valores débito y crédito. Esta lógica debe aplicarse según la naturaleza de cada cuenta, sin perder de vista el origen y la destinación de los recursos.
       p.mb-5 La dinámica contable permite identificar cómo aumentan y disminuyen las cuentas utilizadas para registrar operaciones en una organización solidaria:
       .bg___slider.mb-5
-        .px-5
+        .p-5
           .ajuste-slider(data-aos="zoom-in")
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
@@ -371,7 +371,7 @@
       p El reconocimiento incorpora en la información financiera los efectos de un hecho económico cuando cumple las condiciones del marco aplicable, mientras que la medición determina el valor con el que se representa. Ambos procesos pueden ocurrir antes del movimiento de efectivo y deben generar información relevante y una representación fiel.
       p.mb-5 A continuación, se presentan ejemplos de hechos económicos y los aspectos que deben revisarse para reconocerlos y medirlos adecuadamente:
       .bg___slider.mb-5
-        .px-5
+        .p-5
           .ajuste-slider(data-aos="zoom-in")
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center

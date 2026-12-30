@@ -18,7 +18,7 @@
       p Los estados financieros son informes estructurados sobre la situación financiera, el rendimiento y los flujos de efectivo de una entidad. Su alcance depende del grupo de información financiera, las características de la organización y el marco técnico aplicable; por tanto, no todas las organizaciones solidarias preparan necesariamente el mismo conjunto de estados.
       p.mb-5 Los estados financieros pueden diferenciarse según su finalidad, alcance y periodo:
       .bg___slider.mb-5
-        .px-5
+        .p-5
           .ajuste-slider(data-aos="zoom-in")
             SlyderA(tipo="b")
               .row.justify-content-center.align-items-center
